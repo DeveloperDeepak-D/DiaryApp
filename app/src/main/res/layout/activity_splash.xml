@@ -1,0 +1,14 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:gravity="center"
+    android:background="#FFFFFF"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:src="@drawable/applg"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:contentDescription="Diary Icon"/>
+
+
+</LinearLayout>
